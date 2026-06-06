@@ -30,6 +30,7 @@
 - [Textik](https://textik.com/) - ASCII diagrams editor
 - [emojipedia](http://emojipedia.org/) - 各种类型的emoji表情
 - [Vizua](https://vizua.io/) - Free browser-based image tools — compress, resize, convert (WebP, AVIF), remove background, upscale, OCR. 91 tools, all client-side.
+- [AI Image Combiner](https://aiimgcombiner.com/) - AI tool to merge two photos into one with preset styles and custom prompts for portraits, collages, and social visuals.
 
 ## Screenshot
 - [Screen Guru](https://screen.guru/) - Take clean screenshot of any websites
